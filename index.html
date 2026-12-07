@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Samita Pandey Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, polished and calm — an analyst showing her best work
+   IDEA: a campaign results board: the map of where the work happened, the number it produced
+   PICTURE: Nebraska drawn with the 7 search regions as pulsing radius rings, beside a huge yellow 339
+   COLOUR and TYPE: soft blush fields, deep plum ink #2e1f33, dusty rose accent, lavender support; DM Serif Display + Manrope
+   LAYOUT: full-bleed cobalt hero, yellow number strip, card grid, ink research band, timeline, skills, cobalt footer */
+:root{color-scheme:light dark;--bg:light-dark(#fdf9f7,#1c1520);--ink:light-dark(#2e1f33,#f5ecef);--slate:light-dark(#76677a,#c2b2c3);--line:light-dark(#eee2e1,#3a2c3d);--card:light-dark(#f8eeec,#261d29);--co:light-dark(#f4e3e0,#2a1d2d);--hi:#ebbdb8;--rose:#c4747d;--coral:#b9a6d6;--sage:#a9bfa8;--dk:#2e1f33}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,5vw,80px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400!important;letter-spacing:-.01em}h1,h2,h3{line-height:1.05;text-wrap:balance;margin:0}h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:10px}
+h3{font-size:20px;font-weight:800;line-height:1.2}p{margin:0 0 12px;max-width:68ch}.muted{color:var(--slate)}
+a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between}
+nav b{font-weight:800;font-size:18px;display:flex;align-items:center;gap:10px}
+nav b i{width:32px;height:32px;border-radius:50%;background:var(--dk);color:#fdf9f7;display:grid;place-items:center;font-style:normal;font-size:14px}
+nav .links{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:15px;font-weight:600}
+nav .links a{text-decoration:none;opacity:.85;padding:10px 0}nav .links a:hover{opacity:1}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
+</style>
+<nav><div class="wrap"><b><i>SP</i>Samita Pandey</b><div class="links"><a href="#about">About</a><a href="#approach">Approach</a><a href="#work">Projects</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--co);color:var(--ink);position:relative;overflow:hidden;padding-top:clamp(28px,4vw,56px)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 10%,rgba(235,189,184,.55),transparent 45%),radial-gradient(circle at 10% 90%,rgba(185,166,214,.35),transparent 45%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .hello{display:inline-block;background:var(--hi);color:var(--dk);font-weight:800;font-size:14px;padding:4px 12px;border-radius:999px}
+.me{display:flex;align-items:center;gap:18px;margin-bottom:22px}
+.me img{width:clamp(96px,11vw,132px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 0 0 2px var(--hi),0 12px 28px rgba(46,31,51,.18);flex:none}
+.me b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(24px,2.6vw,30px);margin-bottom:8px}
+.hero h1{font-size:clamp(36px,5vw,58px);font-weight:800;margin-bottom:18px}
+.hero h1 u{text-decoration:none;background:linear-gradient(transparent 62%,rgba(196,116,125,.28) 62%);font-style:italic}
+.hero .lead{font-size:18px;color:var(--slate)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:12px;font-weight:800;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.b1{background:var(--dk);color:#fdf9f7}.b2{border:2px solid var(--ink);color:var(--ink)}
+.mapbox{background:light-dark(rgba(255,255,255,.6),rgba(255,255,255,.05));border:1px solid var(--line);box-shadow:0 20px 50px rgba(46,31,51,.08);border-radius:22px;padding:clamp(14px,2.4vw,24px);backdrop-filter:blur(2px)}
+.mapbox .cap{font-size:14px;font-weight:600;color:var(--slate);margin-bottom:6px}
+.map{position:relative;aspect-ratio:2/1.05}.map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;color:var(--ink)}
+.ring{transform-box:fill-box;transform-origin:center;animation:pulse 2.8s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.35);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+.big{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:10px;background:var(--hi);color:var(--dk);border-radius:16px;padding:14px 20px;box-shadow:0 14px 30px rgba(46,31,51,.12)}
+.big strong{font-size:clamp(52px,7vw,76px);font-weight:800;line-height:.95;font-variant-numeric:tabular-nums}
+.big span{font-weight:700;max-width:26ch;line-height:1.35}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <div class="me"><img src="headshot.jpg" alt="Samita Pandey" width="132" height="132"><div><b>Samita Pandey</b><span class="hello">MS Business Analytics · Dec 2026</span></div></div>
+    <h1>I find out what&rsquo;s working, what isn&rsquo;t, <u>and why</u></h1>
+    <p class="lead">Business analytics graduate from the University of South Dakota with a background in customer service and digital marketing. I measure results, find the patterns behind them and turn the numbers into a clear story people can act on.</p>
+    <div class="cta"><a class="btn b1" href="#work">See my projects</a><a class="btn b2" href="https://github.com/samita-pandey">GitHub</a></div>
+  </div>
+  <figure class="mapbox" style="margin:0">
+    <div class="cap">Featured: family business prospect search across 6 states</div>
+    <div class="map"><svg viewBox="0 0 600 310" role="img" aria-label="Tile map highlighting Idaho, North Dakota, South Dakota, Nebraska, Iowa and Kansas">
+      <g id="pins"></g>
+    </svg></div>
+    <div class="big"><strong id="count" data-end="6">6</strong><span>states searched region by region, with 339 vetted prospects from Nebraska alone</span></div>
+  </figure>
+</div></header>
+
+<style>
+.strip{background:var(--hi);color:var(--dk);border-block:1px solid rgba(46,31,51,.08);padding:22px max(5vw,16px)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.strip div b{display:block;font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(32px,4.2vw,46px);line-height:1;font-variant-numeric:tabular-nums}
+.strip div span{font-size:14px;font-weight:600}
+@media(max-width:700px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}}
+</style>
+<section class="strip"><div class="wrap">
+  <div><b>6</b><span>states searched for family-owned businesses</span></div>
+  <div><b>0.908</b><span>AUC on my heart disease risk model</span></div>
+  <div><b>9,231</b><span>Airbnb listings modeled in SAS</span></div>
+  <div><b>392</b><span>patient reviews analyzed for sentiment</span></div>
+</div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about p{font-size:17px}.about .pull{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(22px,2.4vw,28px);line-height:1.3;color:var(--rose);margin:4px 0 18px;font-style:italic}
+.facts{list-style:none;margin:0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:24px;display:grid;gap:14px}
+.facts li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center}
+.facts i{width:40px;height:40px;border-radius:50%;background:var(--hi);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--dk);font-size:15px}
+.facts b{display:block;font-size:15px}.facts span{font-size:14px;color:var(--slate)}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about"><div class="wrap">
+  <div>
+    <h2>About me</h2>
+    <p class="pull">I like questions that start with &ldquo;where is the time (or money) going?&rdquo;</p>
+    <p>I'm from Nepal, where I earned my Bachelor of Business Management at Tribhuvan University. I started out in customer-facing roles: an internship at Siddhartha Bank, then two years in customer service and digital marketing at Norvic International Hospital.</p>
+    <p>At the hospital, I saw how much patient wait times shaped people's experience, and how staff worked to trace where the time went. That pulled me toward data, and in January 2025 I moved to South Dakota to start my Master of Science in Business Analytics at the University of South Dakota.</p>
+    <p>Today I work as a Graduate Research Assistant in two places: the Dean's Office at USD and the Prairie Family Business Association in Sioux Falls. I enjoy taking messy data, finding the pattern in it and explaining it so a team can make a decision.</p>
+  </div>
+  <ul class="facts">
+    <li><i>NP</i><div><b>From Nepal</b><span>Now based in South Dakota</span></div></li>
+    <li><i>MS</i><div><b>MS Business Analytics</b><span>University of South Dakota, December 2026</span></div></li>
+    <li><i>2+</i><div><b>Years in customer service and digital marketing</b><span>Norvic International Hospital, plus a bank internship</span></div></li>
+    <li><i>&rarr;</i><div><b>Looking for</b><span>Analyst roles where data drives real decisions</span></div></li>
+  </ul>
+</div></section>
+
+<style>
+.fit{background:var(--card);border-block:1px solid var(--line)}
+.fitg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:28px}
+.fitg article{background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.fitg .n{font-family:"DM Serif Display",Georgia,serif;font-size:40px;line-height:1;color:var(--rose)}
+.fitg h3{font-size:18px}.fitg p{font-size:15px;color:var(--slate);margin:0}
+.fitg .ev{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink)}
+.fitg .ev b{color:var(--rose)}
+</style>
+<section class="band fit" id="approach"><div class="wrap">
+  <h2>How I answer &ldquo;did it work, and why?&rdquo;</h2>
+  <p class="muted">The four things a performance analyst does, and where I have already done them.</p>
+  <div class="fitg">
+    <article><div class="n">1</div><h3>Measure against the goal</h3><p>Set a clear objective first, then judge every option against it, not against gut feel.</p><div class="ev"><b>Heart disease project:</b> compared three models on the same test set and picked the one that caught the most real cases (AUC 0.908).</div></article>
+    <article><div class="n">2</div><h3>Find the patterns behind results</h3><p>Look past the headline number to see what actually drives the outcome.</p><div class="ev"><b>Nashville Airbnb:</b> showed guest capacity, minimum stay, property type and location drive price, while review scores barely matter.</div></article>
+    <article><div class="n">3</div><h3>Optimize where the budget goes</h3><p>Use the data to decide how to spend a fixed budget for the best result.</p><div class="ev"><b>Heart disease project:</b> an optimization model on a $9,000 budget found 21.06 expected cases vs. 15.51 by arrival order.</div></article>
+    <article><div class="n">4</div><h3>Tell the story behind the numbers</h3><p>Turn analysis into recaps and presentations that people outside analytics understand.</p><div class="ev"><b>Drug reviews:</b> showed that 64% of top-rated reviews still read as negative, so a star rating alone doesn&rsquo;t tell the full story.</div></article>
+  </div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:22px;margin-top:28px}
+.card{background:var(--card);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;border:1px solid var(--line)}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(46,31,51,.12)}
+.art{height:120px;position:relative}.art svg{position:absolute;inset:0;width:100%;height:100%}
+.shot{display:block;position:relative;width:100%;aspect-ratio:16/9;padding:0;border:0;background:#2e1f33;cursor:zoom-in;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.shot:hover img{transform:scale(1.04)}.shot:focus-visible{outline:3px solid var(--hi);outline-offset:-3px}
+.shot span{position:absolute;right:12px;bottom:12px;background:rgba(253,249,247,.92);color:var(--dk);font:700 13px Manrope,sans-serif;padding:4px 10px;border-radius:8px}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.meta{font-size:13px;color:var(--slate);font-weight:700}
+.card ul{margin:0;padding-left:18px}.card li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.chips span{font-size:13px;font-weight:700;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:3px 9px}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="muted">Work from my graduate assistantships and MSBA courses.</p>
+  <div class="grid">
+    <article class="card">
+      <div class="art" style="background:linear-gradient(135deg,#ebbdb8,#b9a6d6)"><svg viewBox="0 0 400 120" preserveAspectRatio="xMidYMid slice"><g fill="#fff"><rect x="40" y="30" width="320" height="14" rx="7" opacity=".9"/><rect x="80" y="54" width="240" height="14" rx="7" opacity=".65"/><rect x="120" y="78" width="160" height="14" rx="7" opacity=".45"/></g><rect x="160" y="100" width="80" height="12" rx="6" fill="#2e1f33"/></svg></div>
+      <div class="body">
+        <div class="meta">Prairie Family Business Association · 2026</div>
+        <h3>Regional prospect search for family-owned businesses</h3>
+        <ul>
+          <li>Searched for family-owned businesses across 6 states: Nebraska, Kansas, Idaho, South Dakota, North Dakota and Iowa.</li>
+          <li>Ran each state region by region (for example, 7 regions in Nebraska and 10 in Kansas at a 60-mile radius each). Nebraska produced 339 reviewed prospects and Idaho 328.</li>
+          <li>Compared HubSpot with Trello as a lower-cost way to track leads; the team moved to Trello and I loaded the Nebraska and Kansas lists into it.</li>
+          <li>Also documenting five years of member retention rates.</li>
+        </ul>
+        <div class="chips"><span>Python</span><span>Google Colab</span><span>OpenStreetMap</span><span>HubSpot</span><span>Trello</span></div>
+      </div>
+    </article>
+    <article class="card">
+      <button class="shot" data-g="drug" data-i="0"><img src="drug1.jpg" alt="Title slide of the drug review sentiment presentation" loading="lazy"><span>4 slides</span></button>
+      <div class="body">
+        <div class="meta">DSCI 784 Text Analytics · Fall 2026</div>
+        <h3>How patients talk about depression and anxiety medications</h3>
+        <ul>
+          <li>Filtered 4,143 Druglib.com reviews down to 392 (302 depression, 90 anxiety) and cleaned 48,996 words down to 14,698 with tidytext.</li>
+          <li>Found that about two-thirds of sentiment words were negative in both groups.</li>
+          <li>Surprise: <b>64% of reviews rated 8 to 10 still read as negative</b>, because patients describe the symptoms the drug fixed.</li>
+          <li>The same approach works on customer reviews, social comments and survey responses, the earned-media side of a campaign.</li>
+        </ul>
+        <div class="chips"><span>R</span><span>tidytext</span><span>Sentiment analysis</span><span>Text mining</span></div>
+      </div>
+    </article>
+    <article class="card">
+      <button class="shot" data-g="heart" data-i="0"><img src="heart1.jpg" alt="Title slide of the heart disease project presentation" loading="lazy"><span>3 slides</span></button>
+      <div class="body">
+        <div class="meta">DSCI 726 · Fall 2026 · solo project</div>
+        <h3>Heart disease risk: who should a clinic see first?</h3>
+        <ul>
+          <li>Cleaned the UCI Cleveland data (303 patients down to 297) and compared logistic regression, a decision tree and a random forest.</li>
+          <li>Logistic regression predicted best: <b>AUC 0.908</b>, 85.4% accuracy, and it caught 33 of 41 sick patients in the test set.</li>
+          <li>Fed each patient's risk into a binary integer program (lpSolve) to fill 35 weekly slots on a $9,000 budget.</li>
+          <li>The optimized schedule found <b>21.06 expected cases vs. 15.51</b> for first-come, first-served.</li>
+        </ul>
+        <div class="chips"><span>R</span><span>caret</span><span>lpSolve</span><span>Classification</span><span>Optimization</span></div>
+      </div>
+    </article>
+    <article class="card">
+      <button class="shot" data-g="air" data-i="0"><img src="air9.jpg" alt="SAS scatter plots of key predictors against log price" loading="lazy" style="object-position:top"><span>Figure</span></button>
+      <div class="body">
+        <div class="meta">Airbnb data analysis term project · Fall 2026</div>
+        <h3>Predicting Airbnb nightly prices in Nashville</h3>
+        <ul>
+          <li>Cleaned 10,133 Inside Airbnb listings (90 variables) down to 9,231 in SAS, fixing import errors, outliers and a skewed price.</li>
+          <li>Built LASSO, a decision tree and a random forest; the <b>random forest won with 13% lower test error</b> (R² 0.749).</li>
+          <li>Main price drivers: guest capacity, minimum stay, property type and distance from downtown.</li>
+        </ul>
+        <div class="chips"><span>SAS</span><span>LASSO</span><span>Random forest</span><span>Regression</span></div>
+      </div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.dark{background:var(--dk);color:#f5ecef}.dark .muted{color:#c2b2c3}
+.dark .card{background:#3a2a3f;border-color:#4a3750}.dark .meta{color:var(--hi)}
+.dark .body p{color:#e6d9e2}
+</style>
+<section class="band dark" id="research"><div class="wrap">
+  <h2>Research</h2>
+  <p class="muted">Graduate Research Assistant, Dean's Office, University of South Dakota, since August 2026.</p>
+  <div class="grid">
+    <article class="card"><div class="body">
+      <div class="meta">Poster · 2026 Symposium on Substance Use Research</div>
+      <h3>Opioid misuse among pregnant women</h3>
+      <p>Co-author on a poster presented virtually at SOSUR 2026. I reviewed a South Dakota emergency department dataset (6,052 records, 2016 to 2022) for patterns by age, sex, year and diagnosis, and drafted research questions for the next phase. I'm now drafting the methods and results sections, with tables and figures, for the follow-on manuscript.</p>
+    </div></article>
+    <article class="card"><div class="body">
+      <div class="meta">Literature reviews · 2026</div>
+      <h3>Literature matrices on emergency department use</h3>
+      <p>Built a 10-article literature matrix on emergency department use and predictive modeling for at-risk Medicare and Medicaid patients, and a literature review on emphysema emergency visits, admissions and length of stay. Both were summarized in Excel for the dean's research team.</p>
+    </div></article>
+  </div>
+</div></section>
+
+<style>
+.tl{list-style:none;padding:0;margin:28px 0 0;position:relative}
+.tl li{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:6px 32px;padding:18px 0 18px;position:relative}
+.tl li::before{content:"";position:absolute;left:200px;top:0;bottom:0;width:2px;background:var(--line);margin-left:15px}
+.tl li::after{content:"";position:absolute;left:200px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--rose);margin-left:9px;box-shadow:0 0 0 4px var(--bg)}
+.tl li.now::after{background:var(--hi);box-shadow:0 0 0 4px var(--bg),0 0 0 6px var(--rose)}
+.tl .when{color:var(--slate);font-size:15px;font-weight:700;white-space:nowrap;padding-top:2px}
+.tl li>div:last-child{padding-left:16px}.tl h3{font-size:18px;margin-bottom:4px}
+@media(max-width:600px){.tl li{grid-template-columns:minmax(0,1fr);padding-left:30px}.tl li::before,.tl li::after{left:0}.tl li>div:last-child{padding-left:0}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience and education</h2>
+  <ol class="tl">
+    <li class="now"><div class="when">Aug 2026 – now</div><div><h3>Graduate Research Assistant</h3><p class="muted">Dean's Office, University of South Dakota, Vermillion · Prairie Family Business Association, Sioux Falls</p></div></li>
+    <li class="now"><div class="when">Jan 2025 – Dec 2026</div><div><h3>Master of Science in Business Analytics</h3><p class="muted">University of South Dakota</p></div></li>
+    <li><div class="when">Sep 2022 – Nov 2024</div><div><h3>Customer Service and Digital Marketing</h3><p class="muted">Norvic International Hospital, Lalitpur, Nepal. Worked directly with patients and supported the hospital&rsquo;s digital marketing. Saw firsthand how patient wait times affect service, and how staff traced where the time went.</p></div></li>
+    <li><div class="when">Jul 2022</div><div><h3>Bachelor of Business Management</h3><p class="muted">School of Management, Tribhuvan University, Nepal</p></div></li>
+    <li><div class="when">Jan – Mar 2022</div><div><h3>Customer Service Intern</h3><p class="muted">Siddhartha Bank Limited, Bhaktapur, Nepal</p></div></li>
+  </ol>
+</div></section>
+
+<style>
+.skb{background:var(--card);border-block:1px solid var(--line)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;margin-top:26px}
+.sk div{background:var(--bg);border-radius:16px;padding:20px;border:1px solid var(--line)}
+.sk i{display:block;width:40px;height:6px;border-radius:3px;margin-bottom:14px}
+.sk h3{font-size:17px;margin-bottom:6px}.sk p{color:var(--slate);font-size:15px;margin:0}
+</style>
+<section class="band skb" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk">
+    <div><i style="background:var(--rose)"></i><h3>Analysis and modeling</h3><p>R, SAS, Python, regression and classification, optimization (lpSolve), text analytics</p></div>
+    <div><i style="background:var(--coral)"></i><h3>Data work</h3><p>Data cleaning, AI-assisted data cleaning with LLMs in Google Colab, OpenStreetMap / Overpass queries, Excel</p></div>
+    <div><i style="background:var(--hi)"></i><h3>Reporting</h3><p>Presentations, performance summaries, business memos, executive summaries, research posters, literature matrices</p></div>
+    <div><i style="background:var(--sage)"></i><h3>Tools and certificates</h3><p>HubSpot, Trello, Microsoft Office, Bloomberg certificate</p></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--co);color:var(--ink);position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:var(--hi);opacity:.6}
+.contact .wrap{position:relative;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.contact h2{font-size:clamp(34px,5vw,52px)}
+</style>
+<footer class="band contact" id="contact"><div class="wrap">
+  <div><h2>Let's talk</h2><p style="opacity:.88;font-size:18px">Graduating December 2026 and looking for analyst roles.</p></div>
+  <div><a class="btn b1" href="https://github.com/samita-pandey">GitHub: samita-pandey</a></div>
+</div></footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,10,20,.92);display:none;flex-direction:column;align-items:center;justify-content:center;padding:56px 12px 20px}
+.lb.on{display:flex}.lb img{max-width:min(1200px,100%);max-height:calc(100vh - 150px);border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#fff}
+.lb p{color:#eef1f7;margin:14px 0 0;font-weight:600;text-align:center}
+.lb .x,.lb .nv{position:absolute;border:0;background:var(--hi);color:var(--dk);font:800 20px Manrope,sans-serif;width:46px;height:46px;border-radius:50%;cursor:pointer}
+.lb .x{top:10px;right:12px}.lb .pv{left:12px;top:50%}.lb .nx{right:12px;top:50%}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Project screenshots"><button class="x" aria-label="Close">×</button><button class="nv pv" aria-label="Previous">‹</button><img alt=""><p></p><button class="nv nx" aria-label="Next">›</button></div>
+<script>
+{
+  const tiles=[["WA",0,0],["ID",1,0,"Idaho"],["MT",2,0],["ND",3,0,"North Dakota"],["MN",4,0],["WI",5,0],["OR",0,1],["NV",1,1],["WY",2,1],["SD",3,1,"South Dakota"],["IA",4,1,"Iowa"],["IL",5,1],["CA",0,2],["UT",1,2],["CO",2,2],["NE",3,2,"Nebraska"],["MO",4,2],["IN",5,2],["AZ",1,3],["NM",2,3],["KS",3,3,"Kansas"],["AR",4,3],["KY",5,3]];
+  const pins=document.getElementById('pins');
+  let k=0;
+  pins.innerHTML=tiles.map(([a,c,r,name])=>{
+    const x=30+c*92,y=14+r*72;
+    if(!name)return `<rect x="${x}" y="${y}" width="84" height="64" rx="10" fill="currentColor" fill-opacity=".04" stroke="currentColor" stroke-opacity=".15"/><text x="${x+42}" y="${y+38}" text-anchor="middle" font-family="Manrope,sans-serif" font-size="14" font-weight="700" fill="currentColor" fill-opacity=".35">${a}</text>`;
+    const d=(k++*0.45).toFixed(2);
+    return `<rect class="ring" x="${x}" y="${y}" width="84" height="64" rx="10" fill="#c4747d" fill-opacity=".35" style="animation-delay:${d}s"/><rect x="${x}" y="${y}" width="84" height="64" rx="10" fill="#ebbdb8" stroke="#2e1f33" stroke-width="1.5"/><text x="${x+42}" y="${y+40}" text-anchor="middle" font-family="Manrope,sans-serif" font-size="24" font-weight="800" fill="#2e1f33">${a}</text>`;
+  }).join('');
+  const G={heart:[["heart1.jpg","Title slide"],["heart9.jpg","Predictive results: logistic regression performs best"],["heart12.jpg","Prescriptive results: optimization finds the most cases"]],
+    drug:[["drug1.jpg","Title slide"],["drug7.jpg","Two-thirds of sentiment words are negative"],["drug8.jpg","Happy patients still write negative reviews"],["drug11.jpg","Higher ratings, more negative words"]],
+    air:[["air9.jpg","Figure 3 from my SAS report: key predictors vs. log(price)"]]};
+  const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');let cg=null,ci=0;
+  const show=()=>{const [src,cap]=G[cg][ci];li.src=src;li.alt=cap;lp.textContent=cap+'  ('+(ci+1)+' of '+G[cg].length+')';const m=G[cg].length>1;lb.querySelector('.pv').style.display=lb.querySelector('.nx').style.display=m?'':'none'};
+  const close=()=>{lb.classList.remove('on');document.body.style.overflow=''};
+  document.querySelectorAll('.shot').forEach(b=>b.addEventListener('click',()=>{cg=b.dataset.g;ci=0;show();lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus()}));
+  lb.querySelector('.x').addEventListener('click',close);
+  lb.addEventListener('click',e=>{if(e.target===lb)close()});
+  const step=d=>{ci=(ci+d+G[cg].length)%G[cg].length;show()};
+  lb.querySelector('.pv').addEventListener('click',()=>step(-1));lb.querySelector('.nx').addEventListener('click',()=>step(1));
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+  const el=document.getElementById('count');
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){
+    const end=+el.dataset.end,t0=performance.now(),dur=900;
+    const tick=t=>{const p=Math.min(1,(t-t0)/dur);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};
+    el.textContent='0';requestAnimationFrame(tick);
+  }
+}
+</script>
+</body>
+</html>
